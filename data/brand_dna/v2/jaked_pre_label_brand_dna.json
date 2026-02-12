@@ -1,0 +1,103 @@
+{
+  "brand_name": "Jaked",
+  "version": "2.0-pre",
+  "generated_at": "2026-01-26T16:40:40.379683",
+  "brand_context": {
+    "positioning": "Mid-market fashion retailer",
+    "target_customer": "Women",
+    "price_tier": "mid-market",
+    "primary_department": "female",
+    "key_categories": [
+      "Abbigliamento",
+      "Nuoto",
+      "Accessori",
+      "Sport"
+    ]
+  },
+  "trust_hierarchy": {
+    "default": [
+      "title",
+      "description",
+      "visual"
+    ],
+    "attribute_overrides": {
+      "colour": [
+        "visual",
+        "title",
+        "description"
+      ],
+      "pattern": [
+        "visual",
+        "title",
+        "description"
+      ],
+      "sleeve_style": [
+        "title",
+        "visual",
+        "description"
+      ]
+    },
+    "source": "inferred"
+  },
+  "semantic_definitions": {
+    "fit": {
+      "note": "REQUIRES INTERVIEW - How does this brand define fit terms?",
+      "questions": [
+        "What is the difference between 'Relaxed' and 'Loose'?",
+        "What is the difference between 'Standard' and 'Body Skimming'?",
+        "How does 'Tailored' differ from 'Fitted'?"
+      ]
+    },
+    "sleeve_style": {
+      "note": "REQUIRES INTERVIEW - How does this brand distinguish sleeve styles?",
+      "balloon_vs_puffed": "To be defined via interview",
+      "questions": [
+        "Is Balloon vs Puffed based on length, volume location, or naming?",
+        "How do you handle sleeves with volume at shoulder vs throughout?"
+      ]
+    },
+    "neckline": {
+      "note": "REQUIRES INTERVIEW - How does this brand distinguish necklines?",
+      "crew_vs_round": "To be defined via interview",
+      "questions": [
+        "What is the difference between Crew and Round neckline?",
+        "How deep must a neckline be to qualify as Scoop vs Round?"
+      ]
+    }
+  },
+  "title_keyword_rules": {
+    "length": {
+      "mini": {
+        "action": "commit",
+        "value": "Mini",
+        "confidence": 0.9
+      }
+    }
+  },
+  "description_patterns": {
+    "construction_indicators": {},
+    "structured_fields": [],
+    "marketing_vocabulary": [
+      "versatile",
+      "chic",
+      "elegant",
+      "classic",
+      "modern",
+      "occasion"
+    ],
+    "avg_description_length": 320.0,
+    "has_structured_fields": false
+  },
+  "category_context": {
+    "total_products_in_feed": 2570,
+    "category_distribution": {
+      "Abbigliamento": 0.727,
+      "Nuoto": 0.207,
+      "Accessori": 0.065,
+      "Sport": 0.002
+    },
+    "has_petite": false,
+    "has_plus": false,
+    "has_maternity": false
+  }
+}

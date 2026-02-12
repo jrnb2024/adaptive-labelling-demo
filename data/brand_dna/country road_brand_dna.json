@@ -1,0 +1,875 @@
+{
+  "brand_name": "Country Road",
+  "analysis_timestamp": "2026-01-26T09:13:58.484047",
+  "profile": {
+    "brand_name": "Country Road",
+    "total_products": 24648,
+    "categories": {
+      "Tops": 6319,
+      "Dresses": 1795,
+      "Bags": 1467,
+      "Sweatshirts": 1429,
+      "Jumpers": 1172,
+      "Shorts": 1150,
+      "Bottoms": 984,
+      "Socks": 795,
+      "Hats": 711,
+      "Babywear": 669,
+      "Gifts": 541,
+      "Skirts": 539,
+      "Jackets": 485,
+      "Trousers": 468,
+      "Sandals": 431,
+      "Hair Accessories": 404,
+      "Outerwear": 403,
+      "Earrings": 372,
+      "Pyjamas": 359,
+      "Shoes": 347
+    },
+    "price_range": {
+      "min": null,
+      "max": null,
+      "median": null
+    },
+    "has_petite": true,
+    "has_plus": false,
+    "primary_department": "female"
+  },
+  "attribute_distributions": {
+    "Sleeve Style": {
+      "attribute_name": "Sleeve Style",
+      "total_with_value": 7616,
+      "unique_values": 20,
+      "top_values": [
+        [
+          "Standard",
+          4831,
+          63.4
+        ],
+        [
+          "Sleeveless",
+          918,
+          12.1
+        ],
+        [
+          "Balloon",
+          471,
+          6.2
+        ],
+        [
+          "Vest Strap",
+          408,
+          5.4
+        ],
+        [
+          "Capped",
+          237,
+          3.1
+        ],
+        [
+          "Puffed",
+          175,
+          2.3
+        ],
+        [
+          "Spaghetti Straps",
+          147,
+          1.9
+        ],
+        [
+          "Raglan",
+          85,
+          1.1
+        ],
+        [
+          "Angel",
+          80,
+          1.1
+        ],
+        [
+          "Asymmetric",
+          51,
+          0.7
+        ],
+        [
+          "Wide Strap",
+          42,
+          0.6
+        ],
+        [
+          "Cape/Poncho",
+          33,
+          0.4
+        ],
+        [
+          "Dolman/Batwing",
+          31,
+          0.4
+        ],
+        [
+          "Strapless",
+          30,
+          0.4
+        ],
+        [
+          "Volant",
+          20,
+          0.3
+        ]
+      ],
+      "rare_values": [
+        "Spaghetti Straps",
+        "Raglan",
+        "Angel",
+        "Asymmetric",
+        "Wide Strap",
+        "Cape/Poncho",
+        "Dolman/Batwing",
+        "Strapless",
+        "Volant",
+        "Trumpet",
+        "Bell",
+        "Kimono",
+        "Open Slash",
+        "Cape"
+      ]
+    },
+    "Sleeve Length": {
+      "attribute_name": "Sleeve Length",
+      "total_with_value": 12722,
+      "unique_values": 6,
+      "top_values": [
+        [
+          "Long",
+          6479,
+          50.9
+        ],
+        [
+          "Short",
+          3429,
+          27.0
+        ],
+        [
+          "Sleeveless",
+          1868,
+          14.7
+        ],
+        [
+          "Half",
+          798,
+          6.3
+        ],
+        [
+          "3/4",
+          145,
+          1.1
+        ],
+        [
+          "Capped",
+          3,
+          0.0
+        ]
+      ],
+      "rare_values": [
+        "3/4",
+        "Capped"
+      ]
+    },
+    "Neckline": {
+      "attribute_name": "Neckline",
+      "total_with_value": 11804,
+      "unique_values": 37,
+      "top_values": [
+        [
+          "Crew",
+          4381,
+          37.1
+        ],
+        [
+          "Round",
+          1578,
+          13.4
+        ],
+        [
+          "Open Collar",
+          1053,
+          8.9
+        ],
+        [
+          "V-neck",
+          1000,
+          8.5
+        ],
+        [
+          "Classic Shirt Collar",
+          928,
+          7.9
+        ],
+        [
+          "Polo Shirt",
+          670,
+          5.7
+        ],
+        [
+          "High",
+          645,
+          5.5
+        ],
+        [
+          "Low Square",
+          297,
+          2.5
+        ],
+        [
+          "Scoop",
+          231,
+          2.0
+        ],
+        [
+          "Button Down Shirt Collar",
+          99,
+          0.8
+        ],
+        [
+          "Asymmetric",
+          86,
+          0.7
+        ],
+        [
+          "Open Roll/High",
+          86,
+          0.7
+        ],
+        [
+          "Open Collarstand",
+          76,
+          0.6
+        ],
+        [
+          "Boat",
+          72,
+          0.6
+        ],
+        [
+          "High Square",
+          64,
+          0.5
+        ]
+      ],
+      "rare_values": [
+        "Scoop",
+        "Button Down Shirt Collar",
+        "Asymmetric",
+        "Open Roll/High",
+        "Open Collarstand",
+        "Boat",
+        "High Square",
+        "Closed Collar",
+        "High Halter",
+        "Collarless Open",
+        "Peep Hole",
+        "Plunge",
+        "Collarstand",
+        "Strapless",
+        "Roll",
+        "Off the Shoulder",
+        "Zip Opening",
+        "Shawl",
+        "Pussy Bow",
+        "Low Halter"
+      ]
+    },
+    "Fit": {
+      "attribute_name": "Fit",
+      "total_with_value": 16008,
+      "unique_values": 21,
+      "top_values": [
+        [
+          "Standard",
+          5162,
+          32.2
+        ],
+        [
+          "Straight Cut",
+          3636,
+          22.7
+        ],
+        [
+          "Loose",
+          1611,
+          10.1
+        ],
+        [
+          "Body Skimming",
+          991,
+          6.2
+        ],
+        [
+          "Straight Leg",
+          790,
+          4.9
+        ],
+        [
+          "Fitted At Waist & Bust",
+          631,
+          3.9
+        ],
+        [
+          "Tight",
+          617,
+          3.9
+        ],
+        [
+          "Tailored/Fitted",
+          490,
+          3.1
+        ],
+        [
+          "Slim Leg",
+          420,
+          2.6
+        ],
+        [
+          "Wide Leg",
+          357,
+          2.2
+        ],
+        [
+          "Skinny/Tight Leg",
+          340,
+          2.1
+        ],
+        [
+          "Tapered",
+          302,
+          1.9
+        ],
+        [
+          "Fitted At Waist",
+          226,
+          1.4
+        ],
+        [
+          "Slim Fit",
+          218,
+          1.4
+        ],
+        [
+          "Baggy",
+          81,
+          0.5
+        ]
+      ],
+      "rare_values": [
+        "Tapered",
+        "Fitted At Waist",
+        "Slim Fit",
+        "Baggy",
+        "A-line",
+        "Bias",
+        "Empire",
+        "Flares",
+        "Wide",
+        "Bootcut"
+      ]
+    },
+    "Style": {
+      "attribute_name": "Style",
+      "total_with_value": 22583,
+      "unique_values": 272,
+      "top_values": [
+        [
+          "T-shirt",
+          2610,
+          11.6
+        ],
+        [
+          "Shirt",
+          1655,
+          7.3
+        ],
+        [
+          "Standard",
+          1468,
+          6.5
+        ],
+        [
+          "Sweatshirt",
+          1151,
+          5.1
+        ],
+        [
+          "Polo Shirt",
+          684,
+          3.0
+        ],
+        [
+          "Vest",
+          582,
+          2.6
+        ],
+        [
+          "Fit & Flare",
+          469,
+          2.1
+        ],
+        [
+          "Crossbody",
+          452,
+          2.0
+        ],
+        [
+          "Top",
+          452,
+          2.0
+        ],
+        [
+          "Ankle",
+          446,
+          2.0
+        ],
+        [
+          "Chino",
+          416,
+          1.8
+        ],
+        [
+          "Tracksuit",
+          408,
+          1.8
+        ],
+        [
+          "Shorts",
+          398,
+          1.8
+        ],
+        [
+          "Bodysuit",
+          377,
+          1.7
+        ],
+        [
+          "Tote",
+          339,
+          1.5
+        ]
+      ],
+      "rare_values": [
+        "Ankle",
+        "Chino",
+        "Tracksuit",
+        "Shorts",
+        "Bodysuit",
+        "Tote",
+        "Wide Leg",
+        "Jersey",
+        "A-line",
+        "Holdall/Duffle",
+        "Tailored",
+        "Crew",
+        "Leggings",
+        "Cap",
+        "Pyjama Set",
+        "Hoody",
+        "Hoop",
+        "Romper",
+        "Shift",
+        "Blouse"
+      ]
+    },
+    "Length": {
+      "attribute_name": "Length",
+      "total_with_value": 17738,
+      "unique_values": 25,
+      "top_values": [
+        [
+          "Standard",
+          10030,
+          56.5
+        ],
+        [
+          "Mid Thigh",
+          1076,
+          6.1
+        ],
+        [
+          "Below The Bottom",
+          995,
+          5.6
+        ],
+        [
+          "Calf",
+          789,
+          4.4
+        ],
+        [
+          "On The Knee",
+          632,
+          3.6
+        ],
+        [
+          "Ankle",
+          613,
+          3.5
+        ],
+        [
+          "Long Strap",
+          453,
+          2.6
+        ],
+        [
+          "Just Above The Knee",
+          389,
+          2.2
+        ],
+        [
+          "Briefs",
+          367,
+          2.1
+        ],
+        [
+          "Handle",
+          336,
+          1.9
+        ],
+        [
+          "Long",
+          294,
+          1.7
+        ],
+        [
+          "Short Shorts",
+          268,
+          1.5
+        ],
+        [
+          "Mid",
+          263,
+          1.5
+        ],
+        [
+          "Shoulder",
+          261,
+          1.5
+        ],
+        [
+          "Cropped",
+          254,
+          1.4
+        ]
+      ],
+      "rare_values": [
+        "Handle",
+        "Long",
+        "Short Shorts",
+        "Mid",
+        "Shoulder",
+        "Cropped",
+        "Mini",
+        "Short",
+        "Below The Knee",
+        "Floor",
+        "Hand Carry",
+        "Choker",
+        "Rucksack",
+        "Wrist",
+        "Extra Long",
+        "Elbow"
+      ]
+    },
+    "Pattern": {
+      "attribute_name": "Pattern",
+      "total_with_value": 22447,
+      "unique_values": 33,
+      "top_values": [
+        [
+          "Plain",
+          12556,
+          55.9
+        ],
+        [
+          "Brand Logo",
+          3334,
+          14.9
+        ],
+        [
+          "Patterned/Print",
+          1254,
+          5.6
+        ],
+        [
+          "Horizontal Stripe",
+          1069,
+          4.8
+        ],
+        [
+          "Floral",
+          593,
+          2.6
+        ],
+        [
+          "Checked/Gingham",
+          529,
+          2.4
+        ],
+        [
+          "Stripe",
+          514,
+          2.3
+        ],
+        [
+          "Graphic/Slogan",
+          504,
+          2.2
+        ],
+        [
+          "Colourblock",
+          401,
+          1.8
+        ],
+        [
+          "Vertical Stripe",
+          387,
+          1.7
+        ],
+        [
+          "Polka Dot",
+          322,
+          1.4
+        ],
+        [
+          "Character Print",
+          278,
+          1.2
+        ],
+        [
+          "Animal Print",
+          187,
+          0.8
+        ],
+        [
+          "Cable Knit",
+          125,
+          0.6
+        ],
+        [
+          "Marl",
+          77,
+          0.3
+        ]
+      ],
+      "rare_values": [
+        "Colourblock",
+        "Vertical Stripe",
+        "Polka Dot",
+        "Character Print",
+        "Animal Print",
+        "Cable Knit",
+        "Marl",
+        "Pinstripe",
+        "Monogram",
+        "Herringbone",
+        "Geometric",
+        "Paisley",
+        "Dogtooth",
+        "Knit",
+        "Fairisle",
+        "Diamond",
+        "Christmas",
+        "Camouflage",
+        "Argyll",
+        "Tie Dye"
+      ]
+    },
+    "Waist": {
+      "attribute_name": "Waist",
+      "total_with_value": 2123,
+      "unique_values": 3,
+      "top_values": [
+        [
+          "High Rise",
+          1191,
+          56.1
+        ],
+        [
+          "Mid/Regular Rise",
+          927,
+          43.7
+        ],
+        [
+          "Low Rise",
+          5,
+          0.2
+        ]
+      ],
+      "rare_values": [
+        "Low Rise"
+      ]
+    }
+  },
+  "description_patterns": {
+    "avg_description_length": 0,
+    "has_structured_fields": false,
+    "structured_fields_found": [],
+    "fit_definitions": {},
+    "construction_terms": {},
+    "marketing_vocabulary": [],
+    "sleeve_patterns": {}
+  },
+  "naming_conventions": {
+    "common_prefixes": [
+      "Verified",
+      "Organically",
+      "Australian",
+      "Teen",
+      "Unisex",
+      "Regular",
+      "Slim",
+      "Letter",
+      "Long",
+      "Pima"
+    ],
+    "sleeve_keywords_in_titles": {
+      "puff": 212,
+      "bell": 18,
+      "cap": 253,
+      "flutter": 5,
+      "angel": 11,
+      "batwing": 2,
+      "sleeveless": 25,
+      "long sleeve": 770,
+      "short sleeve": 720
+    },
+    "style_keywords_in_titles": {
+      "classic": 95,
+      "tailored": 182,
+      "relaxed": 353,
+      "fitted": 114,
+      "loose": 1,
+      "wrap": 147,
+      "shift": 10,
+      "flare": 52,
+      "pencil": 8,
+      "midi": 341,
+      "maxi": 133
+    },
+    "title_length_avg": 33.0
+  },
+  "potential_issues": {
+    "rare_attribute_values": [
+      "Sleeve Style: Spaghetti Straps",
+      "Sleeve Style: Raglan",
+      "Sleeve Style: Angel",
+      "Sleeve Style: Asymmetric",
+      "Sleeve Style: Wide Strap",
+      "Sleeve Length: 3/4",
+      "Sleeve Length: Capped",
+      "Neckline: Scoop",
+      "Neckline: Button Down Shirt Collar",
+      "Neckline: Asymmetric",
+      "Neckline: Open Roll/High",
+      "Neckline: Open Collarstand",
+      "Fit: Tapered",
+      "Fit: Fitted At Waist",
+      "Fit: Slim Fit",
+      "Fit: Baggy",
+      "Fit: A-line",
+      "Style: Ankle",
+      "Style: Chino",
+      "Style: Tracksuit"
+    ],
+    "name_label_mismatches": [],
+    "cross_attribute_conflicts": [
+      "4 items labeled 'Sleeveless' have non-sleeveless Sleeve Length"
+    ]
+  },
+  "interview_questions": [
+    {
+      "category": "sleeve_naming",
+      "priority": "critical",
+      "question": "When a product title includes a sleeve term (e.g., 'Puff Sleeve Dress'), should we always use that term as the Sleeve Style label, even if the visual construction might suggest something different?",
+      "context": "We found sleeve keywords in product titles. We need to know if the title is the authoritative source for sleeve style.",
+      "data_evidence": "Found sleeve keywords in titles: {'puff': 212, 'bell': 18, 'cap': 253, 'flutter': 5, 'angel': 11, 'batwing': 2, 'sleeveless': 25, 'long sleeve': 770, 'short sleeve': 720}",
+      "suggested_options": [
+        "Yes - title is authoritative for sleeve style",
+        "No - visual construction takes precedence",
+        "It depends on the specific term"
+      ]
+    },
+    {
+      "category": "sleeve",
+      "priority": "critical",
+      "question": "How do you distinguish between 'Balloon' and 'Puffed' sleeves? Is it based on sleeve length, shoulder volume, cuff style, or the product name?",
+      "context": "These two styles are commonly confused. Understanding your convention is essential.",
+      "data_evidence": "Both Balloon and Puffed appear in your data. We need to understand the distinction.",
+      "suggested_options": [
+        "Sleeve length (Balloon=long, Puffed=short)",
+        "Volume location (Balloon=throughout, Puffed=shoulder only)",
+        "Product naming (whatever the title says)",
+        "Construction details (cuff type, gathering)"
+      ]
+    },
+    {
+      "category": "philosophy",
+      "priority": "critical",
+      "question": "When visual appearance, product title, and description disagree about an attribute value, what's your trust hierarchy?",
+      "context": "This determines how we resolve conflicts in automated labeling.",
+      "data_evidence": "This is a foundational question for the labeling system.",
+      "suggested_options": [
+        "Title > Description > Visual",
+        "Description > Title > Visual",
+        "Visual > Title > Description",
+        "It depends on the attribute"
+      ]
+    },
+    {
+      "category": "sleeve",
+      "priority": "high",
+      "question": "We found some rare sleeve styles in your data: ['Angel', 'Cape']. Should we treat these as valid categories or consolidate them?",
+      "context": "Rare values may indicate labeling inconsistency or genuine product variety.",
+      "data_evidence": "Rare sleeve styles found: ['Angel', 'Cape']",
+      "suggested_options": [
+        "Keep as separate categories - they're distinct products",
+        "Consolidate some into broader categories",
+        "These may be labeling errors - review needed"
+      ]
+    },
+    {
+      "category": "neckline",
+      "priority": "high",
+      "question": "You use these round neckline variants: ['Crew', 'Round', 'Scoop']. What's the visual or measurement difference between them?",
+      "context": "These necklines are often confused. Clear definitions help labeling accuracy.",
+      "data_evidence": "Round neckline variants found: ['Crew', 'Round', 'Scoop']",
+      "suggested_options": [
+        "Based on depth (Crew=highest, Round=middle, Scoop=deepest)",
+        "Based on width (Scoop=widest, Crew=narrowest)",
+        "We use them interchangeably",
+        "Different contexts (Crew=knits, Scoop=wovens)"
+      ]
+    },
+    {
+      "category": "sizing",
+      "priority": "medium",
+      "question": "You offer Petite sizing. Are Petite products labeled with the same attribute values as regular sizes, or do they have different conventions?",
+      "context": "Petite products sometimes have different fit semantics.",
+      "data_evidence": "Petite products detected in your catalog.",
+      "suggested_options": [
+        "Same labels - just different measurements",
+        "Some attributes differ (e.g., length names)",
+        "Petite has its own labeling conventions"
+      ]
+    },
+    {
+      "category": "category_rules",
+      "priority": "medium",
+      "question": "Your top categories are: ['Tops', 'Dresses', 'Bags', 'Sweatshirts', 'Jumpers']. Do different categories have different labeling conventions? For example, does 'Relaxed' mean something different for Tops vs Pants?",
+      "context": "Category-specific semantics can cause cross-category inconsistency.",
+      "data_evidence": "Top categories: ['Tops', 'Dresses', 'Bags', 'Sweatshirts', 'Jumpers']",
+      "suggested_options": [
+        "Labels are consistent across categories",
+        "Some attributes vary by category (which ones?)",
+        "Each category has its own conventions"
+      ]
+    }
+  ]
+}

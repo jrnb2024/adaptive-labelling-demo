@@ -1,0 +1,250 @@
+{
+  "brand_name": "Country Road",
+  "version": "2.0-pre",
+  "generated_at": "2026-01-26T16:40:39.980417",
+  "brand_context": {
+    "positioning": "Mid-market fashion retailer",
+    "target_customer": "Women",
+    "price_tier": "mid-market",
+    "primary_department": "female",
+    "key_categories": [
+      "Apparel & Accessories > Clothing > Shirts & Tops",
+      "Apparel & Accessories > Clothing > Pants",
+      "Apparel & Accessories > Shoes",
+      "Apparel & Accessories > Clothing > Shorts",
+      "Apparel & Accessories > Clothing > Dresses",
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Tops",
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Bottoms",
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Sleepwear",
+      "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets",
+      "Apparel & Accessories > Clothing > Underwear & Socks > Socks"
+    ]
+  },
+  "trust_hierarchy": {
+    "default": [
+      "title",
+      "description",
+      "visual"
+    ],
+    "attribute_overrides": {
+      "colour": [
+        "visual",
+        "title",
+        "description"
+      ],
+      "pattern": [
+        "visual",
+        "title",
+        "description"
+      ],
+      "sleeve_style": [
+        "title",
+        "visual",
+        "description"
+      ]
+    },
+    "source": "inferred"
+  },
+  "semantic_definitions": {
+    "fit": {
+      "note": "REQUIRES INTERVIEW - How does this brand define fit terms?",
+      "questions": [
+        "What is the difference between 'Relaxed' and 'Loose'?",
+        "What is the difference between 'Standard' and 'Body Skimming'?",
+        "How does 'Tailored' differ from 'Fitted'?"
+      ]
+    },
+    "sleeve_style": {
+      "note": "REQUIRES INTERVIEW - How does this brand distinguish sleeve styles?",
+      "balloon_vs_puffed": "To be defined via interview",
+      "questions": [
+        "Is Balloon vs Puffed based on length, volume location, or naming?",
+        "How do you handle sleeves with volume at shoulder vs throughout?"
+      ]
+    },
+    "neckline": {
+      "note": "REQUIRES INTERVIEW - How does this brand distinguish necklines?",
+      "crew_vs_round": "To be defined via interview",
+      "questions": [
+        "What is the difference between Crew and Round neckline?",
+        "How deep must a neckline be to qualify as Scoop vs Round?"
+      ]
+    }
+  },
+  "title_keyword_rules": {
+    "sleeve_style": {
+      "puff sleeve": {
+        "action": "commit",
+        "value": "Puffed",
+        "confidence": 0.95
+      },
+      "flutter sleeve": {
+        "action": "commit",
+        "value": "Flutter/Angel",
+        "confidence": 0.85
+      }
+    },
+    "fit": {
+      "relaxed fit": {
+        "action": "commit",
+        "value": "Loose",
+        "confidence": 0.85
+      },
+      "relaxed": {
+        "action": "boost",
+        "value": "Loose",
+        "confidence": 0.7
+      },
+      "tailored fit": {
+        "action": "commit",
+        "value": "Tailored/Fitted",
+        "confidence": 0.85
+      },
+      "tailored": {
+        "action": "boost",
+        "value": "Tailored/Fitted",
+        "confidence": 0.7
+      },
+      "fitted": {
+        "action": "boost",
+        "value": "Tailored/Fitted",
+        "confidence": 0.7
+      },
+      "slim fit": {
+        "action": "commit",
+        "value": "Slim Fit",
+        "confidence": 0.85
+      },
+      "oversized": {
+        "action": "boost",
+        "value": "Loose",
+        "confidence": 0.8
+      },
+      "boxy": {
+        "action": "boost",
+        "value": "Straight Cut",
+        "confidence": 0.75
+      }
+    },
+    "length": {
+      "midi": {
+        "action": "commit",
+        "value": "Midi",
+        "confidence": 0.9
+      },
+      "maxi": {
+        "action": "commit",
+        "value": "Maxi",
+        "confidence": 0.9
+      },
+      "mini": {
+        "action": "commit",
+        "value": "Mini",
+        "confidence": 0.9
+      },
+      "cropped": {
+        "action": "commit",
+        "value": "Cropped",
+        "confidence": 0.85
+      }
+    },
+    "neckline": {
+      "v-neck": {
+        "action": "commit",
+        "value": "V-neck",
+        "confidence": 0.9
+      },
+      "crew neck": {
+        "action": "commit",
+        "value": "Crew",
+        "confidence": 0.9
+      },
+      "scoop neck": {
+        "action": "commit",
+        "value": "Scoop",
+        "confidence": 0.9
+      },
+      "high neck": {
+        "action": "commit",
+        "value": "High",
+        "confidence": 0.85
+      },
+      "off shoulder": {
+        "action": "commit",
+        "value": "Off the Shoulder",
+        "confidence": 0.9
+      },
+      "strapless": {
+        "action": "commit",
+        "value": "Strapless",
+        "confidence": 0.9
+      },
+      "halter": {
+        "action": "commit",
+        "value": "Halter",
+        "confidence": 0.85
+      }
+    },
+    "style": {
+      "wrap": {
+        "action": "boost",
+        "value": "Wrap",
+        "confidence": 0.8
+      },
+      "shift": {
+        "action": "commit",
+        "value": "Shift",
+        "confidence": 0.85
+      },
+      "a-line": {
+        "action": "commit",
+        "value": "A-line",
+        "confidence": 0.85
+      },
+      "pencil": {
+        "action": "commit",
+        "value": "Pencil",
+        "confidence": 0.85
+      },
+      "fit and flare": {
+        "action": "commit",
+        "value": "Fit & Flare",
+        "confidence": 0.85
+      }
+    }
+  },
+  "description_patterns": {
+    "construction_indicators": {},
+    "structured_fields": [],
+    "marketing_vocabulary": [
+      "polished",
+      "classic",
+      "modern"
+    ],
+    "avg_description_length": 104.0,
+    "has_structured_fields": false
+  },
+  "category_context": {
+    "total_products_in_feed": 12205,
+    "category_distribution": {
+      "Apparel & Accessories > Clothing > Shirts & Tops": 0.319,
+      "Apparel & Accessories > Clothing > Pants": 0.093,
+      "Apparel & Accessories > Shoes": 0.091,
+      "Apparel & Accessories > Clothing > Shorts": 0.067,
+      "Apparel & Accessories > Clothing > Dresses": 0.051,
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Tops": 0.049,
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Bottoms": 0.032,
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Sleepwear": 0.026,
+      "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets": 0.02,
+      "Apparel & Accessories > Clothing > Underwear & Socks > Socks": 0.017,
+      "Apparel & Accessories > Clothing > Skirts": 0.016,
+      "Apparel & Accessories > Clothing Accessories > Belts": 0.013,
+      "Apparel & Accessories > Handbags, Wallets & Cases > Handbags": 0.01,
+      "Apparel & Accessories > Clothing > Baby & Toddler Clothing > Baby & Toddler Dresses": 0.007,
+      "Home & Garden > Linens & Bedding > Bedding > Duvet Covers": 0.007
+    },
+    "has_petite": true,
+    "has_plus": false,
+    "has_maternity": false
+  }
+}

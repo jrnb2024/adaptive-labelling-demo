@@ -1,0 +1,733 @@
+{
+  "brand_name": "Jaked",
+  "analysis_timestamp": "2026-01-26T12:20:18.401186",
+  "profile": {
+    "brand_name": "Jaked",
+    "total_products": 2576,
+    "categories": {
+      "Sports Tops": 508,
+      "Sports Sweatshirts": 424,
+      "Sports Outerwear": 292,
+      "Sports Swimsuits": 279,
+      "Sports Equipment": 182,
+      "Sports Bottoms": 163,
+      "Sports Shorts": 135,
+      "Sports Trousers": 134,
+      "Swimsuits": 115,
+      "Sports Bags": 86,
+      "Bikini Tops": 60,
+      "Bikini Bottoms": 54,
+      "Hats": 37,
+      "Dressing Gowns": 14,
+      "Sports Hats": 12,
+      "Sports Bikini Bottoms": 10,
+      "Tops": 9,
+      "Sports Shoes": 9,
+      "Bags": 8,
+      "Sports Accessories Sets": 7
+    },
+    "price_range": {
+      "min": null,
+      "max": null,
+      "median": null
+    },
+    "has_petite": false,
+    "has_plus": false,
+    "primary_department": "female"
+  },
+  "attribute_distributions": {
+    "Sleeve Style": {
+      "attribute_name": "Sleeve Style",
+      "total_with_value": 638,
+      "unique_values": 8,
+      "top_values": [
+        [
+          "Standard",
+          445,
+          69.7
+        ],
+        [
+          "Vest Strap",
+          83,
+          13.0
+        ],
+        [
+          "Capped",
+          46,
+          7.2
+        ],
+        [
+          "Sleeveless",
+          39,
+          6.1
+        ],
+        [
+          "Spaghetti Straps",
+          11,
+          1.7
+        ],
+        [
+          "Raglan",
+          8,
+          1.3
+        ],
+        [
+          "Wide Strap",
+          4,
+          0.6
+        ],
+        [
+          "Balloon",
+          2,
+          0.3
+        ]
+      ],
+      "rare_values": [
+        "Spaghetti Straps",
+        "Raglan",
+        "Wide Strap",
+        "Balloon"
+      ]
+    },
+    "Sleeve Length": {
+      "attribute_name": "Sleeve Length",
+      "total_with_value": 1240,
+      "unique_values": 4,
+      "top_values": [
+        [
+          "Long",
+          722,
+          58.2
+        ],
+        [
+          "Short",
+          343,
+          27.7
+        ],
+        [
+          "Sleeveless",
+          169,
+          13.6
+        ],
+        [
+          "Half",
+          6,
+          0.5
+        ]
+      ],
+      "rare_values": [
+        "Half"
+      ]
+    },
+    "Neckline": {
+      "attribute_name": "Neckline",
+      "total_with_value": 1189,
+      "unique_values": 20,
+      "top_values": [
+        [
+          "Crew",
+          331,
+          27.8
+        ],
+        [
+          "High",
+          257,
+          21.6
+        ],
+        [
+          "Scoop",
+          226,
+          19.0
+        ],
+        [
+          "Round",
+          84,
+          7.1
+        ],
+        [
+          "V-neck",
+          58,
+          4.9
+        ],
+        [
+          "Open Roll/High",
+          55,
+          4.6
+        ],
+        [
+          "Polo Shirt",
+          42,
+          3.5
+        ],
+        [
+          "Zip Opening",
+          32,
+          2.7
+        ],
+        [
+          "Low Square",
+          22,
+          1.9
+        ],
+        [
+          "Plunge",
+          22,
+          1.9
+        ],
+        [
+          "Open Collar",
+          17,
+          1.4
+        ],
+        [
+          "Low Halter",
+          15,
+          1.3
+        ],
+        [
+          "Roll",
+          6,
+          0.5
+        ],
+        [
+          "Asymmetric",
+          6,
+          0.5
+        ],
+        [
+          "Button Down Shirt Collar",
+          4,
+          0.3
+        ]
+      ],
+      "rare_values": [
+        "Low Square",
+        "Plunge",
+        "Open Collar",
+        "Low Halter",
+        "Roll",
+        "Asymmetric",
+        "Button Down Shirt Collar",
+        "Wide Roll/Funnel",
+        "Classic Shirt Collar",
+        "High Halter",
+        "Mandarin",
+        "Sweetheart"
+      ]
+    },
+    "Fit": {
+      "attribute_name": "Fit",
+      "total_with_value": 1863,
+      "unique_values": 14,
+      "top_values": [
+        [
+          "Straight Cut",
+          798,
+          42.8
+        ],
+        [
+          "Tight",
+          248,
+          13.3
+        ],
+        [
+          "Standard",
+          226,
+          12.1
+        ],
+        [
+          "Slim Leg",
+          110,
+          5.9
+        ],
+        [
+          "Skinny/Tight Leg",
+          101,
+          5.4
+        ],
+        [
+          "Tapered",
+          100,
+          5.4
+        ],
+        [
+          "Body Skimming",
+          97,
+          5.2
+        ],
+        [
+          "Straight Leg",
+          93,
+          5.0
+        ],
+        [
+          "Loose",
+          39,
+          2.1
+        ],
+        [
+          "Wide Leg",
+          19,
+          1.0
+        ],
+        [
+          "Tailored/Fitted",
+          15,
+          0.8
+        ],
+        [
+          "Slim Fit",
+          8,
+          0.4
+        ],
+        [
+          "Baggy",
+          6,
+          0.3
+        ],
+        [
+          "Flares",
+          3,
+          0.2
+        ]
+      ],
+      "rare_values": [
+        "Wide Leg",
+        "Tailored/Fitted",
+        "Slim Fit",
+        "Baggy",
+        "Flares"
+      ]
+    },
+    "Style": {
+      "attribute_name": "Style",
+      "total_with_value": 2424,
+      "unique_values": 57,
+      "top_values": [
+        [
+          "T-shirt",
+          275,
+          11.3
+        ],
+        [
+          "Hoody",
+          224,
+          9.2
+        ],
+        [
+          "Top",
+          168,
+          6.9
+        ],
+        [
+          "Joggers",
+          133,
+          5.5
+        ],
+        [
+          "Standard",
+          130,
+          5.4
+        ],
+        [
+          "Tracksuit Top",
+          105,
+          4.3
+        ],
+        [
+          "Sweatshirt",
+          93,
+          3.8
+        ],
+        [
+          "Trunks",
+          88,
+          3.6
+        ],
+        [
+          "Puffa",
+          85,
+          3.5
+        ],
+        [
+          "Swimming Cap",
+          85,
+          3.5
+        ],
+        [
+          "Standard Sports",
+          84,
+          3.5
+        ],
+        [
+          "Briefs",
+          81,
+          3.3
+        ],
+        [
+          "Shorts",
+          78,
+          3.2
+        ],
+        [
+          "Goggles",
+          77,
+          3.2
+        ],
+        [
+          "Raincoat/Mac",
+          71,
+          2.9
+        ]
+      ],
+      "rare_values": [
+        "Rash Suit",
+        "Tracksuit",
+        "Beanie",
+        "Jersey",
+        "Rucksack",
+        "Tote",
+        "Short Shorts",
+        "Gilet",
+        "Cycling ",
+        "Parka",
+        "Surf Shorts",
+        "Gown/Robe",
+        "Gym",
+        "Vest",
+        "Trainers",
+        "Holdall/Duffle",
+        "Towel",
+        "Cap",
+        "Bum/Belt Bag",
+        "Bomber"
+      ]
+    },
+    "Length": {
+      "attribute_name": "Length",
+      "total_with_value": 1674,
+      "unique_values": 12,
+      "top_values": [
+        [
+          "Standard",
+          1158,
+          69.2
+        ],
+        [
+          "Below The Bottom",
+          171,
+          10.2
+        ],
+        [
+          "Cropped",
+          87,
+          5.2
+        ],
+        [
+          "Mid Thigh",
+          71,
+          4.2
+        ],
+        [
+          "Ankle",
+          71,
+          4.2
+        ],
+        [
+          "Just Above The Knee",
+          55,
+          3.3
+        ],
+        [
+          "Short Shorts",
+          32,
+          1.9
+        ],
+        [
+          "Calf",
+          18,
+          1.1
+        ],
+        [
+          "On The Knee",
+          6,
+          0.4
+        ],
+        [
+          "Handle",
+          2,
+          0.1
+        ],
+        [
+          "Below The Knee",
+          2,
+          0.1
+        ],
+        [
+          "Mini",
+          1,
+          0.1
+        ]
+      ],
+      "rare_values": [
+        "Short Shorts",
+        "Calf",
+        "On The Knee",
+        "Handle",
+        "Below The Knee",
+        "Mini"
+      ]
+    },
+    "Pattern": {
+      "attribute_name": "Pattern",
+      "total_with_value": 2387,
+      "unique_values": 16,
+      "top_values": [
+        [
+          "Plain",
+          1124,
+          47.1
+        ],
+        [
+          "Brand Logo",
+          846,
+          35.4
+        ],
+        [
+          "Graphic/Slogan",
+          151,
+          6.3
+        ],
+        [
+          "Patterned/Print",
+          124,
+          5.2
+        ],
+        [
+          "Colourblock",
+          97,
+          4.1
+        ],
+        [
+          "Stripe",
+          21,
+          0.9
+        ],
+        [
+          "Paisley",
+          8,
+          0.3
+        ],
+        [
+          "Vertical Stripe",
+          3,
+          0.1
+        ],
+        [
+          "Floral",
+          3,
+          0.1
+        ],
+        [
+          "Animal Print",
+          2,
+          0.1
+        ],
+        [
+          "Camouflage",
+          2,
+          0.1
+        ],
+        [
+          "Character Print",
+          2,
+          0.1
+        ],
+        [
+          "Polka Dot",
+          1,
+          0.0
+        ],
+        [
+          "Pinstripe",
+          1,
+          0.0
+        ],
+        [
+          "Horizontal Stripe",
+          1,
+          0.0
+        ]
+      ],
+      "rare_values": [
+        "Stripe",
+        "Paisley",
+        "Vertical Stripe",
+        "Floral",
+        "Animal Print",
+        "Camouflage",
+        "Character Print",
+        "Polka Dot",
+        "Pinstripe",
+        "Horizontal Stripe",
+        "Marl"
+      ]
+    },
+    "Waist": {
+      "attribute_name": "Waist",
+      "total_with_value": 497,
+      "unique_values": 3,
+      "top_values": [
+        [
+          "Mid/Regular Rise",
+          225,
+          45.3
+        ],
+        [
+          "High Rise",
+          223,
+          44.9
+        ],
+        [
+          "Low Rise",
+          49,
+          9.9
+        ]
+      ],
+      "rare_values": []
+    }
+  },
+  "description_patterns": {
+    "avg_description_length": 320.0,
+    "has_structured_fields": false,
+    "structured_fields_found": [],
+    "fit_definitions": {},
+    "construction_terms": {
+      "loose": 8,
+      "zip": 254,
+      "tie": 11
+    },
+    "marketing_vocabulary": [
+      "versatile",
+      "chic",
+      "elegant",
+      "classic",
+      "modern"
+    ],
+    "sleeve_patterns": {}
+  },
+  "naming_conventions": {
+    "common_prefixes": [
+      "Felpa",
+      "Giacca",
+      "Costume",
+      "Maglia",
+      "Pantaloni",
+      "Shorts",
+      "Canotta",
+      "Slip",
+      "Cuffia",
+      "Leggings"
+    ],
+    "sleeve_keywords_in_titles": {
+      "cap": 57
+    },
+    "style_keywords_in_titles": {
+      "classic": 7,
+      "loose": 12
+    },
+    "title_length_avg": 17.0
+  },
+  "potential_issues": {
+    "rare_attribute_values": [
+      "Sleeve Style: Spaghetti Straps",
+      "Sleeve Style: Raglan",
+      "Sleeve Style: Wide Strap",
+      "Sleeve Style: Balloon",
+      "Sleeve Length: Half",
+      "Neckline: Low Square",
+      "Neckline: Plunge",
+      "Neckline: Open Collar",
+      "Neckline: Low Halter",
+      "Neckline: Roll",
+      "Fit: Wide Leg",
+      "Fit: Tailored/Fitted",
+      "Fit: Slim Fit",
+      "Fit: Baggy",
+      "Fit: Flares",
+      "Style: Rash Suit",
+      "Style: Tracksuit",
+      "Style: Beanie",
+      "Style: Jersey",
+      "Style: Rucksack"
+    ],
+    "name_label_mismatches": [],
+    "cross_attribute_conflicts": [
+      "2 items labeled 'Sleeveless' have non-sleeveless Sleeve Length"
+    ]
+  },
+  "interview_questions": [
+    {
+      "category": "sleeve_naming",
+      "priority": "critical",
+      "question": "When a product title includes a sleeve term (e.g., 'Puff Sleeve Dress'), should we always use that term as the Sleeve Style label, even if the visual construction might suggest something different?",
+      "context": "We found sleeve keywords in product titles. We need to know if the title is the authoritative source for sleeve style.",
+      "data_evidence": "Found sleeve keywords in titles: {'cap': 57}",
+      "suggested_options": [
+        "Yes - title is authoritative for sleeve style",
+        "No - visual construction takes precedence",
+        "It depends on the specific term"
+      ]
+    },
+    {
+      "category": "philosophy",
+      "priority": "critical",
+      "question": "When visual appearance, product title, and description disagree about an attribute value, what's your trust hierarchy?",
+      "context": "This determines how we resolve conflicts in automated labeling.",
+      "data_evidence": "This is a foundational question for the labeling system.",
+      "suggested_options": [
+        "Title > Description > Visual",
+        "Description > Title > Visual",
+        "Visual > Title > Description",
+        "It depends on the attribute"
+      ]
+    },
+    {
+      "category": "neckline",
+      "priority": "high",
+      "question": "You use these round neckline variants: ['Crew', 'Scoop', 'Round']. What's the visual or measurement difference between them?",
+      "context": "These necklines are often confused. Clear definitions help labeling accuracy.",
+      "data_evidence": "Round neckline variants found: ['Crew', 'Scoop', 'Round']",
+      "suggested_options": [
+        "Based on depth (Crew=highest, Round=middle, Scoop=deepest)",
+        "Based on width (Scoop=widest, Crew=narrowest)",
+        "We use them interchangeably",
+        "Different contexts (Crew=knits, Scoop=wovens)"
+      ]
+    },
+    {
+      "category": "marketing",
+      "priority": "medium",
+      "question": "Your descriptions use marketing terms like: ['versatile', 'chic', 'elegant', 'classic', 'modern']. Should any of these influence labeling, or are they purely marketing?",
+      "context": "Some brands use marketing terms that correlate with specific attributes.",
+      "data_evidence": "Marketing terms found: ['versatile', 'chic', 'elegant', 'classic', 'modern']",
+      "suggested_options": [
+        "These are purely marketing - ignore for labeling",
+        "Some terms indicate specific styles (which ones?)",
+        "These describe fit/style and should influence labels"
+      ]
+    },
+    {
+      "category": "category_rules",
+      "priority": "medium",
+      "question": "Your top categories are: ['Sports Tops', 'Sports Sweatshirts', 'Sports Outerwear', 'Sports Swimsuits', 'Sports Equipment']. Do different categories have different labeling conventions? For example, does 'Relaxed' mean something different for Tops vs Pants?",
+      "context": "Category-specific semantics can cause cross-category inconsistency.",
+      "data_evidence": "Top categories: ['Sports Tops', 'Sports Sweatshirts', 'Sports Outerwear', 'Sports Swimsuits', 'Sports Equipment']",
+      "suggested_options": [
+        "Labels are consistent across categories",
+        "Some attributes vary by category (which ones?)",
+        "Each category has its own conventions"
+      ]
+    }
+  ]
+}
