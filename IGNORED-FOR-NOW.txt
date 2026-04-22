@@ -1,0 +1,13 @@
+IGNORED FOR NOW — 2026-04-18
+
+Per user direction during estate CT-integration planning session, this
+directory is treated as an experimental / working folder and is NOT part
+of the estate governance audit or CT integration contract (SVC-003).
+
+If this is later promoted to a proper app that participates in the estate
+(CT auth, Docker-only rule, shared governance), remove this file and add
+the standard governance docs (CLAUDE.md, docs/governance/BACKLOG.md,
+docs/governance/STATUS.md).
+
+Until then: do not apply estate standards; do not wire CT auth;
+do not include in conformance reports.
